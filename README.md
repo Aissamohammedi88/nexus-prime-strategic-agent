@@ -71,19 +71,6 @@ Bâti sur une logique déterministe et un moteur d'inférence modulaire, il ne s
 
 NEXUS-PRIME s'installe et se déploie via un protocole en 5 étapes rigoureuses :
 
-```bash
-# Télécharger et rendre exécutable le script de déploiement
-chmod +x scripts/lancer_nexus_ollama.sh
-
-# Lancer la séquence complète de bootstrap
-./scripts/lancer_nexus_ollama.sh
-
-
-
-Déroulement de la séquence :
-
-
-
 
 [1/5] Prérequis : Vérification et installation système (curl, unzip, python3).
 
