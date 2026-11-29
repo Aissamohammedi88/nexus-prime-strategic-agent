@@ -16,3 +16,68 @@ bin-release/
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Poids lourds & Checkpoints temporaires (ne pas pousser sur GitHub)
+*.npz
+*.bin
+*.gguf
+*.safetensors
+*.pt
+*.pth
+checkpoints/
+*.ckpt
+
+# Environnements virtuels
+.venv/
+venv/
+ENV/
+env/
+
+# Logs, Télémetrie & Démon Ollama
+*.log
+/tmp/
+ollama.log
+vscode-bridge.log
+loss_curve.csv
+reports/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Archives & Fichiers Zip/Tar
+*.zip
+*.tar.gz
+*.tar
+*.rar
+
+# Clés d'API & Secrets d'environnement
+.env
+.env.local
+.env.*.local
+secrets.json
